@@ -309,10 +309,12 @@ static int goodix_spi_remove(struct spi_device *spi)
 
 #ifdef CONFIG_OF
 static const struct of_device_id spi_matchs[] = {
-	//	{.compatible = "goodix,gt9897S",},
-	//	{.compatible = "goodix,gt9897T",},
-	//	{.compatible = "goodix,gt9966S",},
-	//	{.compatible = "goodix,gt9916S",},
+	{
+		.compatible = "goodix,gt9916S",
+	},
+	{
+		.compatible = "goodix,gt9916S2",
+	},
 	{
 		.compatible = "xiaomi,l12-spi",
 	},
