@@ -109,8 +109,12 @@
 #define DRV_SEN_SELFCODE_REG_BRD 0x14556
 #define DIFF_CODE_DATA_REG_BRD 0x14D00
 
+#ifndef ABS
 #define ABS(val) ((val < 0) ? -(val) : val)
+#endif
+#ifndef MAX
 #define MAX(a, b) ((a > b) ? a : b)
+#endif
 
 static bool module_initialized;
 static struct seq_file *g_seq;
